@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions</title>
+</head>
+<body>
+
+    <button onclick="greetings()">Say greetings</button>
+    <br>
+    <button onclick="multiply()">Show product</button>
+
+
+    <script>
+        function greetings(){
+            document.write("Greetings fellow companions!")
+        }
+
+        function multiply(){
+            var a=5
+            var b=9
+            var product=a*b
+            document.write("The product is:"+ product)
+        }
+
+        function divide(x,y){
+            return x/y
+        }
+        document.write('<br>The quotient is:' + divide(81,9))
+    </script>
+</body>
+</html>
